@@ -1,0 +1,44 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jottapê modas</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<p class="faixa">Varejo sem pedido mínimo · Frete grátis em Araucária</p>
+<header class="hero">
+  <img src="logo.png" alt="Jottapê modas">
+  <p class="olho">Jottapê modas em Araucária</p>
+  <h1>Catálogo <span>Varejo</span></h1>
+  <p>Escolha as peças, monte o carrinho e feche o pedido pelo WhatsApp.</p>
+  <a class="btn" href="#catalogo">Ver catálogo</a>
+</header>
+<ol class="passos">
+  <li><b>01</b><h3>Sem pedido mínimo</h3><p>Venda no varejo: compre quantas peças quiser.</p></li>
+  <li><b>02</b><h3>Desconto à vista</h3><p>Negocie direto com a loja no WhatsApp ao finalizar.</p></li>
+  <li><b>03</b><h3>Entrega pela loja</h3><p>Grátis em Araucária. Fora, o frete é calculado pela distância.</p></li>
+  <li><b>04</b><h3>Como pagar</h3><p>Visa, Mastercard, iFood Benefícios, Smiles, Flash ou à vista combinado no WhatsApp.</p></li>
+</ol>
+<nav id="catalogo"><input id="busca" type="search" placeholder="Buscar peça, descrição ou tipo" aria-label="Buscar">
+  <div id="cats" class="pills"></div><div id="subs" class="pills menor"></div></nav>
+<p class="recado"><b>Monte seu pedido aqui</b> e finalize pelo WhatsApp. O desconto à vista é combinado no <b>atendimento</b>.</p>
+<main id="vitrine"><p class="vazio">Carregando peças…</p></main>
+<button id="abrir" class="btn flutua"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.4a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L20 8H6"/></svg>Carrinho (<span id="qtd">0</span>)</button>
+<dialog id="carrinho">
+  <header><h2>Seu carrinho</h2><button id="fechar" aria-label="Fechar">✕</button></header>
+  <div id="itens"></div>
+  <p class="total">Subtotal estimado <b id="subtotal"></b></p>
+  <form id="pedido">
+    <input name="nome" placeholder="Seu nome" required>
+    <input name="local" placeholder="Cidade / Bairro" required>
+    <p>Em Araucária não há frete. Fora, ele é calculado pela distância. Desconto à vista pode ser negociado no atendimento.</p>
+    <button class="btn">Finalizar no WhatsApp</button>
+  </form>
+</dialog>
+<aside class="grupo">
+  <h2>Fique por dentro das ofertas</h2>
+  <p>Entre no grupo do WhatsApp da loja e receba as novidades e promoções primeiro.</p>
+  <a class="btn" href="https://chat.whatsapp.com/DwROXhSZo5sEhEPlfh7pQB?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener"><img src="wpp.png" alt="" class="ico" onerror="this.remove()">Entrar no grupo de ofertas</a>
+</aside>
+<footer>Jottapê modas · Araucária, PR</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="/api/config"></script><script src="common.js"></script><script src="app.js"></script>
+</body></html>

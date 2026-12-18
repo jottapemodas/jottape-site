@@ -1,0 +1,27 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Painel | Jottapê modas</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body class="painel">
+<h1>Painel da loja</h1><p id="aviso" role="status"></p>
+<form id="login"><input name="usuario" placeholder="Usuário" required><input name="senha" type="password" placeholder="Senha" required><button class="btn">Entrar</button></form>
+<div id="area" hidden>
+  <button id="sair">Sair</button>
+  <h2 id="titulo">Novo produto</h2>
+  <form id="produto">
+    <input type="hidden" name="id">
+    <input name="nome" placeholder="Nome" required>
+    <select name="categoria" aria-label="Categoria"></select><select name="subcategoria" aria-label="Subcategoria"></select>
+    <input name="preco" type="number" step="0.01" min="0" placeholder="Preço (ex.: 59.90)" required>
+    <textarea name="descricao" placeholder="Descrição"></textarea>
+    <input name="tamanhos" placeholder="Tamanhos, separados por vírgula">
+    <input name="cores" placeholder="Cores/opções, separadas por vírgula">
+    <input name="estoque" type="number" min="0" placeholder="Estoque" required>
+    <label>Foto <input name="foto" type="file" accept="image/*"></label>
+    <button class="btn">Salvar produto</button><button type="reset">Limpar</button>
+  </form>
+  <h2>Produtos</h2><div id="lista"></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="/api/config"></script><script src="common.js"></script><script src="admin.js"></script>
+</body></html>
